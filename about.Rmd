@@ -1,5 +1,59 @@
 ---
-title: "About This Website"
+title: "About me"
 ---
 
-More about this website.
+## From Medicine to Data-Driven Public Health
+
+I'm an international medical graduate who started my career in clinical practice, working across both urban and resource-limited settings. That experience shaped how I think about healthcare—not just at the level of individual patients, but at the level of systems.
+
+In practice, I saw the same pattern repeatedly: care wasn't just determined by clinical need, but by access, infrastructure, and resource constraints. That realization is what pushed me toward public health.
+
+I wanted to move from treating individual cases to understanding *why patterns exist*—and how they can be improved at scale.
+
+## What I'm Doing Now
+
+I'm currently an MPH candidate in Epidemiology at Emory University's Rollins School of Public Health, with a certificate in Data Science.
+
+My work focuses on analyzing healthcare data to understand utilization patterns, identify gaps in service delivery, and support decision-making. I'm particularly interested in real-world data, EHRs, program data, and health system data and how it can be used in practical, high-impact ways.
+
+## What I'm Interested In
+
+**Healthcare Access & Equity**  
+Understanding where and why access breaks down, and how systems can be designed to function better.
+
+**Health Systems & Utilization**  
+How care is actually delivered, used, and disrupted across different populations and contexts.
+
+**Crisis & Humanitarian Health**  
+Maintaining essential health services under conditions of instability and constraint.
+
+**Applied Data Science in Healthcare**  
+Using statistical methods and machine learning where they meaningfully improve insight, not just where they add complexity.
+
+## Technical Skills
+
+**Languages & Tools:** R, Python, SQL, SAS
+**Methods:** Statistical modeling, causal inference, machine learning (including CART and clustering)  
+**Visualization:** ggplot2, Plotly, Flexdashboard, Shiny, 
+**Other:** Data cleaning, database design, and reproducible research workflows
+
+## Education
+
+**Master of Public Health (MPH), Epidemiology**  
+Emory University's Rollins School of Public Health  
+Certificate in Data Science | Expected 2026
+
+**MBBS (International Medical Graduate)**  
+Clinical experience across urban and rural healthcare settings
+
+## Where I'm Headed
+
+I'm building a career at the intersection of healthcare, data, and decision-making—particularly in roles that involve working with real-world health data to inform strategy, improve delivery, and evaluate impact.
+
+What I bring is a combination of clinical context and analytical thinking: I don't just look at data—I think about what it represents in practice, and what decisions it should drive.
+
+## Let's Connect
+
+I'm always open to conversations around healthcare analytics, public health, and data-driven problem solving.
+
+[LinkedIn](https://www.linkedin.com/in/abha-namjoshi-62a676268/) | [GitHub](https://github.com/abhanam)

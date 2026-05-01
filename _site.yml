@@ -1,9 +1,29 @@
-name: "Abha's Website"
+name: "Abha Namjoshi"
 navbar:
-  title: "Abha's Website"
   left:
-    - text: "Home"
-      href: index.html
-    - text: "About"
-      href: about.html
+  - text: Home
+    href: index.html
+    icon: fa-home
+  - text: About
+    href: about.html
+    icon: fa-book-open
+  - text: Projects
+    href: projects.html
+    icon: fa-laptop
+  - text: Resume
+    href: files/AbhaNamjoshi_Resume.pdf
+    icon: fa-briefcase
+  right:
+  - href: https://github.com/abhanam
+    icon: fa-github
+  - href: https://www.linkedin.com/in/abha-namjoshi-62a676268/
+    icon: fa-linkedin
 output_dir: docs
+output:
+  html_document:
+    theme: cosmo
+    type: inverse
+    css: style.css
+    includes: 
+      in_header: header.html
+  

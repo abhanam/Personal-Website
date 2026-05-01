@@ -1,0 +1,51 @@
+---
+title: "My Projects"
+---
+
+<div class="row">
+
+<div class="col-sm-6">
+<a href="https://abhanam.github.io/Health_Service_Dashboard/" class="project-link">
+<div class="panel panel-default">
+<div class="panel-heading">
+<h3 class="panel-title">Health service utilization dashboard</h3>
+</div>
+<div class="panel-body">
+
+**Interactive Health Systems Analysis**
+
+Analyzed healthcare service utilization patterns during the 2025 Gaza conflict using 147,430 encounters from CARE International's primary health center. Identified critical gaps in psychosocial services and demonstrated that preventive care remained viable during crisis. Built an interactive dashboard to help strategize humanitarian resource allocation at the PHCC.
+
+</div>
+</div>
+</a>
+</div>
+
+<div class="col-sm-6">
+<a href="https://github.com/abhanam/Final_Project" class="project-link">
+<div class="panel panel-default">
+<div class="panel-heading">
+<h3 class="panel-title">Analysis of heart disease risk</h3>
+</div>
+<div class="panel-body">
+
+**Reproducible Analysis of Heart Disease Risk Using Clinical Predictors**
+
+This project analyzes a Heart Failure Prediction Dataset of 918 patients to identify key clinical predictors of heart disease using summary statistics, visualizations, and logistic regression modeling. We explored associations between demographic, clinical, and exercise-related variables (e.g., age, chest pain type, MaxHR, ST slope) and the binary heart disease outcome.
+
+</div>
+</div>
+</a>
+</div>
+
+</div>
+
+---
+
+## Additional Work
+
+**AI Governance in Healthcare:** Developed a structured repository of AI governance standards across U.S. healthcare systems, organizing regulatory frameworks and institutional policies into a usable resource for research and policy analysis.
+
+**Understanding multi-morbidity patterns in Arthritis patients using machine learning** Used machine learning to identify high-risk arthritis patients in a large EHR dataset, discovering that just 3% of patients account for extraordinary hospital utilization, averaging 36.5 encounters per year and 144 days hospitalized. Demonstrated that disease severity outweighs demographic factors in predicting healthcare use, providing actionable insights for resource allocation and intervention targeting.
+
+**Health Systems Research:** Built an interactive map to examine how nursing workforce distribution aligns with population needs, highlighting potential gaps in access to care.

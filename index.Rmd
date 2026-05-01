@@ -1,9 +1,33 @@
 ---
-title: "My Website"
+title: ""
 ---
 
-Hello, Website!
+::: columns
+::: {.column width="50%" style="text-align: center;"}
+```{r, echo=FALSE, fig.align='center', out.width='80%'}
+knitr::include_graphics("images/Abha_headshot.JPG")
+```
 
-For more information about simple R Markdown websites, please read the documentation at https://bookdown.org/yihui/rmarkdown/rmarkdown-site.html.
+## Abha Namjoshi
 
-Please also note that simple R Markdown sites are _not_ based on **blogdown**. They are probably good for websites with only a few Rmd documents. For larger-scale and more sophisticated websites (such as blogs), you may want to use **blogdown** instead: https://github.com/rstudio/blogdown.
+:::
+
+::: {.column width="50%" style="text-align: left;"}
+## Bridging Clinical Medicine and Data-Driven Public Health
+
+I'm an international medical graduate and MPH candidate in Epidemiology at Emory University, with a focus on healthcare data and analytics. My work centers on understanding healthcare utilization, access, and system-level challenges using real-world data.
+
+I'm particularly interested in applying data science to improve healthcare delivery, especially in complex and resource-constrained settings.
+
+**My work includes:**
+
+- Healthcare utilization and multimorbidity analysis using EHR data  
+- Health service delivery in conflict settings  
+- Data-driven approaches to healthcare systems and policy  
+
+Explore my projects to see how I apply data to real-world health challenges.
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/abha-namjoshi-62a676268/) | [GitHub](https://github.com/abhanam)
+:::
